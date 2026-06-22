@@ -1,6 +1,6 @@
 flask
 gunicorn
-google-genai
+google-generativeai
 python-dotenv
 reportlab
 flask-sqlalchemy
