@@ -1,6 +1,4 @@
-flask
-gunicorn
+streamlit
 google-generativeai
 python-dotenv
 reportlab
-flask-sqlalchemy

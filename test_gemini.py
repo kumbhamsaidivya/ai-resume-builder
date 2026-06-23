@@ -6,10 +6,8 @@ load_dotenv()
 
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("models/gemini-2.5-flash")
 
-response = model.generate_content(
-    "Write one sentence about AI."
-)
+response = model.generate_content("Write one sentence about AI.")
 
 print(response.text)
