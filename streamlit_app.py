@@ -15,9 +15,7 @@ st.write("Generate ATS-Friendly Resumes and Cover Letters using Gemini AI")
 
 # Input Fields
 name = st.text_input("Full Name", key="name_input")
-
-# Using text_area for email because your text_input was not capturing value
-email = st.text_area("Email Address", key="email_input")
+email = st.text_input("Email Address", key="email_input")
 
 education = st.text_area(
     "Education",
@@ -33,10 +31,6 @@ projects = st.text_area(
     "Projects",
     placeholder="Project Name - Description"
 )
-
-# Debug Information
-st.write("Name Entered:", name)
-st.write("Email Entered:", email)
 
 # Generate Button
 if st.button("Generate Resume & Cover Letter"):

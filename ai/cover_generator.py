@@ -8,6 +8,7 @@ genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
 model = genai.GenerativeModel("models/gemini-2.5-flash")
 
+
 def generate_cover(data):
 
     prompt = f"""
